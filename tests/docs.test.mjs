@@ -61,7 +61,7 @@ test('README.md is clean Indonesian without em-dash or emojis', () => {
   const readme = fs.readFileSync(readmePath, 'utf8');
   assert.ok(!readme.includes('\u2014'), 'README.md must not contain em-dash (—)');
   assert.ok(!/[\u{1F300}-\u{1FAFF}]/u.test(readme), 'README.md must not contain emojis');
-  assert.ok(readme.includes('NaulanDarmawan'), 'README.md should mention NaulanDarmawan deploy steps');
+  assert.ok(readme.includes('naulandarmawan.github.io'), 'README.md should include the live link');
 });
 
 test('Navigation menu IDs and App Guides are consistent', () => {
